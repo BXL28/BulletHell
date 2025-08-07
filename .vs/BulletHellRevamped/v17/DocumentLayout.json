@@ -1,0 +1,106 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\xieli\\BulletHellRevamped\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{35E372FF-F5F7-FDF3-D5C8-E1643E3DD489}|Assembly-CSharp.csproj|c:\\users\\xieli\\bullethellrevamped\\assets\\settings\\scenes\\scoremanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35E372FF-F5F7-FDF3-D5C8-E1643E3DD489}|Assembly-CSharp.csproj|solutionrelative:assets\\settings\\scenes\\scoremanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35E372FF-F5F7-FDF3-D5C8-E1643E3DD489}|Assembly-CSharp.csproj|C:\\Users\\xieli\\BulletHellRevamped\\assets\\settings\\scenes\\restart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35E372FF-F5F7-FDF3-D5C8-E1643E3DD489}|Assembly-CSharp.csproj|solutionrelative:assets\\settings\\scenes\\restart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35E372FF-F5F7-FDF3-D5C8-E1643E3DD489}|Assembly-CSharp.csproj|C:\\Users\\xieli\\BulletHellRevamped\\assets\\settings\\scenes\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35E372FF-F5F7-FDF3-D5C8-E1643E3DD489}|Assembly-CSharp.csproj|solutionrelative:assets\\settings\\scenes\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35E372FF-F5F7-FDF3-D5C8-E1643E3DD489}|Assembly-CSharp.csproj|C:\\Users\\xieli\\BulletHellRevamped\\assets\\settings\\scenes\\screencolider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35E372FF-F5F7-FDF3-D5C8-E1643E3DD489}|Assembly-CSharp.csproj|solutionrelative:assets\\settings\\scenes\\screencolider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35E372FF-F5F7-FDF3-D5C8-E1643E3DD489}|Assembly-CSharp.csproj|C:\\Users\\xieli\\BulletHellRevamped\\assets\\settings\\scenes\\star.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35E372FF-F5F7-FDF3-D5C8-E1643E3DD489}|Assembly-CSharp.csproj|solutionrelative:assets\\settings\\scenes\\star.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "player.cs",
+              "DocumentMoniker": "C:\\Users\\xieli\\BulletHellRevamped\\Assets\\Settings\\Scenes\\player.cs",
+              "RelativeDocumentMoniker": "Assets\\Settings\\Scenes\\player.cs",
+              "ToolTip": "C:\\Users\\xieli\\BulletHellRevamped\\Assets\\Settings\\Scenes\\player.cs",
+              "RelativeToolTip": "Assets\\Settings\\Scenes\\player.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAuwD8AAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T22:01:56.26Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Star.cs",
+              "DocumentMoniker": "C:\\Users\\xieli\\BulletHellRevamped\\Assets\\Settings\\Scenes\\Star.cs",
+              "RelativeDocumentMoniker": "Assets\\Settings\\Scenes\\Star.cs",
+              "ToolTip": "C:\\Users\\xieli\\BulletHellRevamped\\Assets\\Settings\\Scenes\\Star.cs",
+              "RelativeToolTip": "Assets\\Settings\\Scenes\\Star.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAUwA4AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T23:38:34.852Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ScoreManager.cs",
+              "DocumentMoniker": "C:\\Users\\xieli\\BulletHellRevamped\\Assets\\Settings\\Scenes\\ScoreManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Settings\\Scenes\\ScoreManager.cs",
+              "ToolTip": "C:\\Users\\xieli\\BulletHellRevamped\\Assets\\Settings\\Scenes\\ScoreManager.cs",
+              "RelativeToolTip": "Assets\\Settings\\Scenes\\ScoreManager.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAkwBIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T00:20:31.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ScreenColider.cs",
+              "DocumentMoniker": "C:\\Users\\xieli\\BulletHellRevamped\\Assets\\Settings\\Scenes\\ScreenColider.cs",
+              "RelativeDocumentMoniker": "Assets\\Settings\\Scenes\\ScreenColider.cs",
+              "ToolTip": "C:\\Users\\xieli\\BulletHellRevamped\\Assets\\Settings\\Scenes\\ScreenColider.cs",
+              "RelativeToolTip": "Assets\\Settings\\Scenes\\ScreenColider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T00:28:31.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "restart.cs",
+              "DocumentMoniker": "C:\\Users\\xieli\\BulletHellRevamped\\Assets\\Settings\\Scenes\\restart.cs",
+              "RelativeDocumentMoniker": "Assets\\Settings\\Scenes\\restart.cs",
+              "ToolTip": "C:\\Users\\xieli\\BulletHellRevamped\\Assets\\Settings\\Scenes\\restart.cs",
+              "RelativeToolTip": "Assets\\Settings\\Scenes\\restart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T02:35:21.616Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
